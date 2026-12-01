@@ -11048,8 +11048,8 @@
       {
         "title": "Cross List Seats",
         "capacity": 9999,
-        "actual": 32,
-        "remaining": 9967
+        "actual": 33,
+        "remaining": 9966
       }
     ],
     "corequisites": [
@@ -11111,8 +11111,8 @@
       {
         "title": "Seats",
         "capacity": 24,
-        "actual": 13,
-        "remaining": 11
+        "actual": 14,
+        "remaining": 10
       },
       {
         "title": "Waitlist Seats",
@@ -11123,8 +11123,8 @@
       {
         "title": "Cross List Seats",
         "capacity": 9999,
-        "actual": 32,
-        "remaining": 9967
+        "actual": 33,
+        "remaining": 9966
       }
     ],
     "corequisites": [
@@ -15811,8 +15811,8 @@
       {
         "title": "Seats",
         "capacity": 15,
-        "actual": 12,
-        "remaining": 3
+        "actual": 14,
+        "remaining": 1
       },
       {
         "title": "Waitlist Seats",
@@ -15877,8 +15877,8 @@
       {
         "title": "Seats",
         "capacity": 15,
-        "actual": 12,
-        "remaining": 3
+        "actual": 13,
+        "remaining": 2
       },
       {
         "title": "Waitlist Seats",
@@ -55627,8 +55627,8 @@
       {
         "title": "Seats",
         "capacity": 50,
-        "actual": 2,
-        "remaining": 48
+        "actual": 4,
+        "remaining": 46
       },
       {
         "title": "Waitlist Seats",
@@ -56177,8 +56177,8 @@
       {
         "title": "Seats",
         "capacity": 999,
-        "actual": 486,
-        "remaining": 513
+        "actual": 489,
+        "remaining": 510
       },
       {
         "title": "Waitlist Seats",
@@ -104054,7 +104054,8 @@
         },
         "scheduleType": null,
         "instructors": [
-          "Yusuf Soner"
+          "Yusuf Soner",
+          "Şule Yalçın"
         ]
       }
     ],
@@ -105652,7 +105653,8 @@
         },
         "scheduleType": null,
         "instructors": [
-          "Yusuf Soner"
+          "Yusuf Soner",
+          "Şule Yalçın"
         ]
       }
     ],
