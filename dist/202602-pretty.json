@@ -100408,6 +100408,23 @@
     "method": "TR",
     "credits": 3,
     "catalogEntryURL": "https://suis.sabanciuniv.edu/prod/bwckctlg.p_display_courses?term_in=202602&one_subj=MGMT&sel_crse_strt=603&sel_crse_end=603&sel_subj=&sel_levl=&sel_schd=&sel_coll=&sel_divs=&sel_dept=&sel_attr=",
+    "schedule": [
+      {
+        "type": "Online",
+        "time": {
+          "from": "5:40 pm",
+          "to": "8:30 pm"
+        },
+        "days": "W",
+        "where": null,
+        "dateRange": {
+          "from": "Feb 15, 2027",
+          "to": "Apr 23, 2027"
+        },
+        "scheduleType": null,
+        "instructors": null
+      }
+    ],
     "ectsScience": null,
     "ectsEngineering": null,
     "availability": [
