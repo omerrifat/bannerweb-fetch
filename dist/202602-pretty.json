@@ -58577,7 +58577,7 @@
         },
         "scheduleType": null,
         "instructors": [
-          "Aziz Emre Günel"
+          "Türkan Yosun"
         ]
       }
     ],
@@ -73129,11 +73129,11 @@
       {
         "type": "Class",
         "time": {
-          "from": "10:40 am",
-          "to": "11:30 am"
+          "from": "2:40 pm",
+          "to": "3:30 pm"
         },
-        "days": "W",
-        "where": "FMAN G062",
+        "days": "M",
+        "where": "FMAN G050",
         "dateRange": {
           "from": "Feb 15, 2027",
           "to": "May 28, 2027"
@@ -73149,9 +73149,9 @@
     "availability": [
       {
         "title": "Seats",
-        "capacity": 50,
+        "capacity": 10,
         "actual": 0,
-        "remaining": 50
+        "remaining": 10
       },
       {
         "title": "Waitlist Seats",
@@ -86599,27 +86599,10 @@
       {
         "type": "Class",
         "time": {
-          "from": "8:40 am",
-          "to": "9:30 am"
+          "from": "9:40 am",
+          "to": "12:30 pm"
         },
-        "days": "M",
-        "where": "FMAN G060",
-        "dateRange": {
-          "from": "Feb 15, 2027",
-          "to": "May 28, 2027"
-        },
-        "scheduleType": null,
-        "instructors": [
-          "Berna Beyhan"
-        ]
-      },
-      {
-        "type": "Class",
-        "time": {
-          "from": "8:40 am",
-          "to": "10:30 am"
-        },
-        "days": "F",
+        "days": "R",
         "where": "FMAN L018",
         "dateRange": {
           "from": "Feb 15, 2027",
