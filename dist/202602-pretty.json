@@ -28797,7 +28797,7 @@
           "to": "10:30 am"
         },
         "days": "F",
-        "where": "FENS G055",
+        "where": "FASS 1076",
         "dateRange": {
           "from": "Feb 15, 2027",
           "to": "May 28, 2027"
@@ -28860,7 +28860,7 @@
           "to": "12:30 pm"
         },
         "days": "F",
-        "where": "FASS G006",
+        "where": "FASS 1076",
         "dateRange": {
           "from": "Feb 15, 2027",
           "to": "May 28, 2027"
@@ -94318,11 +94318,11 @@
       {
         "type": "Class",
         "time": {
-          "from": "11:40 am",
+          "from": "12:40 pm",
           "to": "1:30 pm"
         },
         "days": "M",
-        "where": "FENS L056",
+        "where": "FASS 1050",
         "dateRange": {
           "from": "Feb 15, 2027",
           "to": "May 28, 2027"
@@ -94335,11 +94335,11 @@
       {
         "type": "Class",
         "time": {
-          "from": "4:40 pm",
-          "to": "5:30 pm"
+          "from": "12:40 pm",
+          "to": "2:30 pm"
         },
         "days": "T",
-        "where": "FENS G029",
+        "where": "FENS L045",
         "dateRange": {
           "from": "Feb 15, 2027",
           "to": "May 28, 2027"
