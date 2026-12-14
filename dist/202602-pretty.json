@@ -100406,6 +100406,36 @@
         },
         "scheduleType": null,
         "instructors": null
+      },
+      {
+        "type": "Class",
+        "time": {
+          "from": "1:40 pm",
+          "to": "4:30 pm"
+        },
+        "days": "R",
+        "where": "FMAN G050",
+        "dateRange": {
+          "from": "Apr 29, 2027",
+          "to": "May 28, 2027"
+        },
+        "scheduleType": null,
+        "instructors": null
+      },
+      {
+        "type": "Class",
+        "time": {
+          "from": "1:40 pm",
+          "to": "4:30 pm"
+        },
+        "days": "T",
+        "where": "FMAN G065",
+        "dateRange": {
+          "from": "May 04, 2027",
+          "to": "May 28, 2027"
+        },
+        "scheduleType": null,
+        "instructors": null
       }
     ],
     "ectsScience": null,
