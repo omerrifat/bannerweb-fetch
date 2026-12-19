@@ -59611,8 +59611,8 @@
       {
         "title": "Seats",
         "capacity": 55,
-        "actual": 45,
-        "remaining": 10
+        "actual": 44,
+        "remaining": 11
       },
       {
         "title": "Waitlist Seats",
@@ -65977,8 +65977,8 @@
       {
         "title": "Seats",
         "capacity": 50,
-        "actual": 10,
-        "remaining": 40
+        "actual": 9,
+        "remaining": 41
       },
       {
         "title": "Waitlist Seats",
@@ -75362,8 +75362,8 @@
       {
         "title": "Seats",
         "capacity": 63,
-        "actual": 56,
-        "remaining": 7
+        "actual": 55,
+        "remaining": 8
       },
       {
         "title": "Waitlist Seats",
@@ -77384,8 +77384,8 @@
       {
         "title": "Seats",
         "capacity": 15,
-        "actual": 9,
-        "remaining": 6
+        "actual": 8,
+        "remaining": 7
       },
       {
         "title": "Waitlist Seats",
@@ -77396,8 +77396,8 @@
       {
         "title": "Cross List Seats",
         "capacity": 9999,
-        "actual": 13,
-        "remaining": 9985
+        "actual": 12,
+        "remaining": 9986
       }
     ]
   },
@@ -77468,8 +77468,8 @@
       {
         "title": "Cross List Seats",
         "capacity": 9999,
-        "actual": 13,
-        "remaining": 9985
+        "actual": 12,
+        "remaining": 9986
       }
     ]
   },
@@ -118597,8 +118597,8 @@
       {
         "title": "Seats",
         "capacity": 1,
-        "actual": 1,
-        "remaining": 0
+        "actual": 2,
+        "remaining": -1
       },
       {
         "title": "Waitlist Seats",
