@@ -54,7 +54,7 @@
           "to": "12:30 pm"
         },
         "days": "W",
-        "where": "FENS L063",
+        "where": "FMAN G042",
         "dateRange": {
           "from": "Feb 15, 2027",
           "to": "May 28, 2027"
@@ -120,7 +120,7 @@
           "to": "12:30 pm"
         },
         "days": "T",
-        "where": "FASS 1096",
+        "where": "FMAN G042",
         "dateRange": {
           "from": "Feb 15, 2027",
           "to": "May 28, 2027"
@@ -137,7 +137,7 @@
           "to": "11:30 am"
         },
         "days": "W",
-        "where": "FENS L063",
+        "where": "FMAN G042",
         "dateRange": {
           "from": "Feb 15, 2027",
           "to": "May 28, 2027"
@@ -6018,11 +6018,11 @@
       {
         "type": "Class",
         "time": {
-          "from": "2:40 pm",
-          "to": "3:30 pm"
+          "from": "9:40 am",
+          "to": "10:30 am"
         },
-        "days": "M",
-        "where": "FENS G015",
+        "days": "R",
+        "where": "FENS L056",
         "dateRange": {
           "from": "Feb 15, 2027",
           "to": "May 28, 2027"
@@ -6035,11 +6035,11 @@
       {
         "type": "Class",
         "time": {
-          "from": "8:40 am",
-          "to": "10:30 am"
+          "from": "3:40 pm",
+          "to": "5:30 pm"
         },
-        "days": "T",
-        "where": "FENS G015",
+        "days": "F",
+        "where": "FENS L056",
         "dateRange": {
           "from": "Feb 15, 2027",
           "to": "May 28, 2027"
@@ -6104,11 +6104,11 @@
       {
         "type": "Class",
         "time": {
-          "from": "5:40 pm",
-          "to": "7:30 pm"
+          "from": "8:40 am",
+          "to": "10:30 am"
         },
-        "days": "W",
-        "where": "FMAN L014",
+        "days": "T",
+        "where": "FENS G015",
         "dateRange": {
           "from": "Feb 15, 2027",
           "to": "May 28, 2027"
@@ -6171,7 +6171,24 @@
       {
         "type": "Class",
         "time": {
-          "from": "9:40 am",
+          "from": "12:40 pm",
+          "to": "1:30 pm"
+        },
+        "days": "T",
+        "where": "FENS L063",
+        "dateRange": {
+          "from": "Feb 15, 2027",
+          "to": "May 28, 2027"
+        },
+        "scheduleType": null,
+        "instructors": [
+          "Mert Kalfa"
+        ]
+      },
+      {
+        "type": "Class",
+        "time": {
+          "from": "10:40 am",
           "to": "12:30 pm"
         },
         "days": "R",
@@ -100537,6 +100554,150 @@
         "capacity": 15,
         "actual": 0,
         "remaining": 15
+      },
+      {
+        "title": "Waitlist Seats",
+        "capacity": 0,
+        "actual": 0,
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "name": "Metallurgy in Manufacturing Processes",
+    "crn": 24014,
+    "subject": "MFG",
+    "code": 518,
+    "type": null,
+    "section": "0",
+    "detailURL": "https://suis.sabanciuniv.edu/prod/bwckschd.p_disp_detail_sched?term_in=202602&crn_in=24014",
+    "term": "Spring 2026-2027",
+    "levels": [
+      "Doctorate",
+      "Undeclared",
+      "Scientific Preparatory",
+      "Undergraduate",
+      "Masters",
+      "Special Student",
+      "Exchange - Socrates Erasmus UG",
+      "Exchange - Socrates Erasmus MA",
+      "Exchange - Socrates Erasmus DR",
+      "Exchange - Erasmus Mundus MA",
+      "Exchange - Erasmus Mundus DR",
+      "Exchange - Erasmus Mundus UG"
+    ],
+    "ects": 10,
+    "language": "English",
+    "faculty": "FENS",
+    "campus": "Sabancı University Campus",
+    "scheduleType": "Lecture",
+    "method": "TR",
+    "credits": 3,
+    "catalogEntryURL": "https://suis.sabanciuniv.edu/prod/bwckctlg.p_display_courses?term_in=202602&one_subj=MFG&sel_crse_strt=518&sel_crse_end=518&sel_subj=&sel_levl=&sel_schd=&sel_coll=&sel_divs=&sel_dept=&sel_attr=",
+    "schedule": [
+      {
+        "type": "Class",
+        "time": {
+          "from": "10:40 am",
+          "to": "12:30 pm"
+        },
+        "days": "T",
+        "where": "FENS L061",
+        "dateRange": {
+          "from": "Feb 15, 2027",
+          "to": "May 28, 2027"
+        },
+        "scheduleType": null,
+        "instructors": null
+      },
+      {
+        "type": "Class",
+        "time": {
+          "from": "9:40 am",
+          "to": "10:30 am"
+        },
+        "days": "R",
+        "where": "FENS L061",
+        "dateRange": {
+          "from": "Feb 15, 2027",
+          "to": "May 28, 2027"
+        },
+        "scheduleType": null,
+        "instructors": null
+      }
+    ],
+    "ectsScience": null,
+    "ectsEngineering": null,
+    "availability": [
+      {
+        "title": "Seats",
+        "capacity": 20,
+        "actual": 0,
+        "remaining": 20
+      },
+      {
+        "title": "Waitlist Seats",
+        "capacity": 0,
+        "actual": 0,
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "name": "Metallurgy in Manufacturing Processes Lab.",
+    "crn": 24015,
+    "subject": "MFG",
+    "code": 518,
+    "type": "L",
+    "section": "0",
+    "detailURL": "https://suis.sabanciuniv.edu/prod/bwckschd.p_disp_detail_sched?term_in=202602&crn_in=24015",
+    "term": "Spring 2026-2027",
+    "levels": [
+      "Doctorate",
+      "Undeclared",
+      "Scientific Preparatory",
+      "Undergraduate",
+      "Masters",
+      "Special Student",
+      "Exchange - Socrates Erasmus UG",
+      "Exchange - Socrates Erasmus MA",
+      "Exchange - Socrates Erasmus DR",
+      "Exchange - Erasmus Mundus MA",
+      "Exchange - Erasmus Mundus DR",
+      "Exchange - Erasmus Mundus UG"
+    ],
+    "language": "English",
+    "faculty": "FENS",
+    "campus": "Sabancı University Campus",
+    "scheduleType": "Lab",
+    "method": "TR",
+    "credits": 0,
+    "catalogEntryURL": "https://suis.sabanciuniv.edu/prod/bwckctlg.p_display_courses?term_in=202602&one_subj=MFG&sel_crse_strt=518L&sel_crse_end=518L&sel_subj=&sel_levl=&sel_schd=&sel_coll=&sel_divs=&sel_dept=&sel_attr=",
+    "schedule": [
+      {
+        "type": "Class",
+        "time": {
+          "from": "1:40 pm",
+          "to": "3:30 pm"
+        },
+        "days": "R",
+        "where": "FENS G025",
+        "dateRange": {
+          "from": "Feb 15, 2027",
+          "to": "May 28, 2027"
+        },
+        "scheduleType": null,
+        "instructors": null
+      }
+    ],
+    "ectsScience": null,
+    "ectsEngineering": null,
+    "availability": [
+      {
+        "title": "Seats",
+        "capacity": 20,
+        "actual": 0,
+        "remaining": 20
       },
       {
         "title": "Waitlist Seats",
