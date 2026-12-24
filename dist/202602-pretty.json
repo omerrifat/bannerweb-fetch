@@ -55729,8 +55729,8 @@
           "from": "2:40 pm",
           "to": "5:30 pm"
         },
-        "days": "F",
-        "where": "FMAN G060",
+        "days": "R",
+        "where": "FMAN L018",
         "dateRange": {
           "from": "Feb 15, 2027",
           "to": "May 28, 2027"
@@ -86449,11 +86449,11 @@
       {
         "type": "Class",
         "time": {
-          "from": "9:40 am",
-          "to": "12:30 pm"
+          "from": "1:40 pm",
+          "to": "4:30 pm"
         },
-        "days": "T",
-        "where": "FMAN G056",
+        "days": "W",
+        "where": "FMAN G050",
         "dateRange": {
           "from": "Feb 15, 2027",
           "to": "May 28, 2027"
@@ -95684,11 +95684,11 @@
       {
         "type": "Class",
         "time": {
-          "from": "2:40 pm",
-          "to": "5:30 pm"
+          "from": "3:40 pm",
+          "to": "6:30 pm"
         },
-        "days": "M",
-        "where": "FASS 1050",
+        "days": "W",
+        "where": "UC G030",
         "dateRange": {
           "from": "Feb 15, 2027",
           "to": "May 28, 2027"
