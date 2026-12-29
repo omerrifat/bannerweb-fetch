@@ -30537,9 +30537,9 @@
     "availability": [
       {
         "title": "Seats",
-        "capacity": 108,
+        "capacity": 109,
         "actual": 109,
-        "remaining": -1
+        "remaining": 0
       },
       {
         "title": "Waitlist Seats",
@@ -37687,8 +37687,8 @@
       {
         "title": "Seats",
         "capacity": 50,
-        "actual": 11,
-        "remaining": 39
+        "actual": 12,
+        "remaining": 38
       },
       {
         "title": "Waitlist Seats",
@@ -118596,9 +118596,9 @@
     "availability": [
       {
         "title": "Seats",
-        "capacity": 1,
+        "capacity": 2,
         "actual": 2,
-        "remaining": -1
+        "remaining": 0
       },
       {
         "title": "Waitlist Seats",
