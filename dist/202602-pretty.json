@@ -23,6 +23,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -88,6 +89,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -412,8 +414,8 @@
         ]
       }
     ],
-    "ectsScience": null,
-    "ectsEngineering": null,
+    "ectsScience": 0,
+    "ectsEngineering": 0,
     "availability": [
       {
         "title": "Seats",
@@ -466,7 +468,7 @@
           "to": "12:30 pm"
         },
         "days": "T",
-        "where": "FASS G048",
+        "where": "FASS 1080",
         "dateRange": {
           "from": "Feb 15, 2027",
           "to": "May 28, 2027"
@@ -483,7 +485,7 @@
           "to": "11:30 am"
         },
         "days": "W",
-        "where": "FMAN G056",
+        "where": "FASS 1096",
         "dateRange": {
           "from": "Feb 15, 2027",
           "to": "May 28, 2027"
@@ -572,7 +574,7 @@
           "to": "12:30 pm"
         },
         "days": "W",
-        "where": "FMAN G062",
+        "where": "FASS 1096",
         "dateRange": {
           "from": "Feb 15, 2027",
           "to": "May 28, 2027"
@@ -750,8 +752,8 @@
         ]
       }
     ],
-    "ectsScience": null,
-    "ectsEngineering": null,
+    "ectsScience": 0,
+    "ectsEngineering": 0,
     "availability": [
       {
         "title": "Seats",
@@ -1104,7 +1106,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 7,
-    "faculty": "FASS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -1295,8 +1297,8 @@
         ]
       }
     ],
-    "ectsScience": null,
-    "ectsEngineering": null,
+    "ectsScience": 0,
+    "ectsEngineering": 0,
     "availability": [
       {
         "title": "Seats",
@@ -1592,8 +1594,8 @@
         ]
       }
     ],
-    "ectsScience": null,
-    "ectsEngineering": null,
+    "ectsScience": 0,
+    "ectsEngineering": 0,
     "availability": [
       {
         "title": "Seats",
@@ -1740,8 +1742,8 @@
         ]
       }
     ],
-    "ectsScience": null,
-    "ectsEngineering": null,
+    "ectsScience": 0,
+    "ectsEngineering": 0,
     "availability": [
       {
         "title": "Seats",
@@ -2269,7 +2271,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 7,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "credits": 4,
@@ -2419,7 +2421,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "credits": 3,
@@ -2566,7 +2568,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -2649,7 +2651,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 7,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "credits": 4,
@@ -3482,7 +3484,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 7,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "credits": 4,
@@ -4305,7 +4307,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 7,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "credits": 4,
@@ -5194,7 +5196,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 7,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "credits": 4,
@@ -5821,7 +5823,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 6,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -5972,7 +5974,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 6,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -6276,7 +6278,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 7,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -6427,7 +6429,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 6,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -8102,7 +8104,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -8488,7 +8490,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 7,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "credits": 4,
@@ -8577,10 +8579,10 @@
       {
         "type": "Class",
         "time": {
-          "from": "12:40 pm",
-          "to": "1:30 pm"
+          "from": "4:40 pm",
+          "to": "7:30 pm"
         },
-        "days": "M",
+        "days": "W",
         "where": "FENS G049/G050",
         "dateRange": {
           "from": "Feb 15, 2027",
@@ -9609,7 +9611,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 7,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "credits": 4,
@@ -9841,7 +9843,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 6,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "credits": 3,
@@ -10146,7 +10148,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -13851,7 +13853,7 @@
       "Special Student"
     ],
     "ects": 3,
-    "faculty": "FASS",
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "credits": 2,
@@ -13911,7 +13913,7 @@
       "Special Student"
     ],
     "ects": 3,
-    "faculty": "FASS",
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "credits": 2,
@@ -13971,7 +13973,7 @@
       "Special Student"
     ],
     "ects": 3,
-    "faculty": "FASS",
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "credits": 2,
@@ -14032,7 +14034,7 @@
       "Special Student"
     ],
     "ects": 3,
-    "faculty": "FASS",
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "credits": 2,
@@ -14093,7 +14095,7 @@
       "Special Student"
     ],
     "ects": 3,
-    "faculty": "FASS",
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "credits": 2,
@@ -14159,7 +14161,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FASS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "credits": 3,
@@ -14445,7 +14447,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FASS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "credits": 3,
@@ -15489,7 +15491,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FASS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -17090,7 +17092,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 6,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "credits": 3,
@@ -17169,7 +17171,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 6,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "credits": 3,
@@ -17901,7 +17903,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 6,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "credits": 3,
@@ -18069,7 +18071,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 6,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "credits": 3,
@@ -18151,7 +18153,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 6,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "credits": 3,
@@ -22379,7 +22381,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 7,
-    "faculty": "FASS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "credits": 3,
@@ -22596,7 +22598,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 6,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -22679,7 +22681,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 6,
-    "faculty": "FASS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "credits": 3,
@@ -22817,7 +22819,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 6,
-    "faculty": "FASS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "credits": 3,
@@ -24703,7 +24705,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 6,
-    "faculty": "FASS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "credits": 3,
@@ -24773,7 +24775,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 6,
-    "faculty": "FASS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "credits": 3,
@@ -24927,7 +24929,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 6,
-    "faculty": "FASS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "credits": 3,
@@ -26777,6 +26779,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -26845,6 +26848,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -26913,6 +26917,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -26981,6 +26986,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -27049,6 +27055,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -27117,6 +27124,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -27185,7 +27193,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
-    "faculty": "FASS",
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -27257,7 +27265,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
-    "faculty": "FASS",
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -27329,7 +27337,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
-    "faculty": "FASS",
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -27401,7 +27409,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
-    "faculty": "FASS",
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -27473,7 +27481,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
-    "faculty": "FASS",
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -27545,7 +27553,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
-    "faculty": "FASS",
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -27617,7 +27625,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
-    "faculty": "FASS",
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -27689,7 +27697,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
-    "faculty": "FASS",
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -27761,7 +27769,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
-    "faculty": "FASS",
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -27833,7 +27841,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
-    "faculty": "FASS",
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -27905,7 +27913,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
-    "faculty": "FASS",
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -27977,7 +27985,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
-    "faculty": "FASS",
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -28049,7 +28057,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
-    "faculty": "FASS",
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -28121,7 +28129,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
-    "faculty": "FASS",
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -28184,7 +28192,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
-    "faculty": "FASS",
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -28256,7 +28264,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
-    "faculty": "FASS",
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -28328,7 +28336,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
-    "faculty": "FASS",
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -28400,7 +28408,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
-    "faculty": "FASS",
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -28472,7 +28480,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
-    "faculty": "FASS",
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -28535,7 +28543,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
-    "faculty": "FASS",
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -28607,7 +28615,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
-    "faculty": "FASS",
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -28895,7 +28903,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 6,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -28983,7 +28991,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 6,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -29371,7 +29379,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 6,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -32728,8 +32736,8 @@
         ]
       }
     ],
-    "ectsScience": null,
-    "ectsEngineering": null,
+    "ectsScience": 0,
+    "ectsEngineering": 0,
     "availability": [
       {
         "title": "Seats",
@@ -32963,7 +32971,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 7,
-    "faculty": "FASS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Studio",
     "credits": 4,
@@ -33189,7 +33197,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 7,
-    "faculty": "FASS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Studio",
     "credits": 3,
@@ -33683,7 +33691,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FASS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "credits": 3,
@@ -33749,7 +33757,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FASS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "credits": 3,
@@ -34958,7 +34966,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "credits": 3,
@@ -35159,7 +35167,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -35221,7 +35229,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -35283,7 +35291,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -35345,7 +35353,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -35407,7 +35415,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -35469,7 +35477,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -35531,7 +35539,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -35593,7 +35601,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -35655,7 +35663,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -35717,7 +35725,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -35779,7 +35787,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -35841,7 +35849,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -35903,7 +35911,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -35965,7 +35973,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -36027,7 +36035,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -36089,7 +36097,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -36151,7 +36159,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -36213,7 +36221,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -36275,7 +36283,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -36337,7 +36345,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -36399,7 +36407,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -36461,7 +36469,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -36523,7 +36531,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -36585,7 +36593,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -36647,7 +36655,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -36709,7 +36717,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -36771,7 +36779,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -36833,7 +36841,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -36895,7 +36903,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -36957,7 +36965,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -37019,7 +37027,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -37081,7 +37089,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -37143,7 +37151,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -42016,6 +42024,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -44611,7 +44620,7 @@
           "to": "10:30 am"
         },
         "days": "W",
-        "where": "FMAN G056",
+        "where": "FASS 1096",
         "dateRange": {
           "from": "Feb 15, 2027",
           "to": "May 28, 2027"
@@ -44628,7 +44637,7 @@
           "to": "12:30 pm"
         },
         "days": "R",
-        "where": "FMAN G056",
+        "where": "FMAN G098",
         "dateRange": {
           "from": "Feb 15, 2027",
           "to": "May 28, 2027"
@@ -45614,7 +45623,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
-    "faculty": "FASS",
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -47241,7 +47250,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 6,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -48102,7 +48111,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 7,
-    "faculty": "FASS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Studio",
     "credits": 4,
@@ -48416,8 +48425,8 @@
         ]
       }
     ],
-    "ectsScience": null,
-    "ectsEngineering": null,
+    "ectsScience": 0,
+    "ectsEngineering": 0,
     "availability": [
       {
         "title": "Seats",
@@ -48670,7 +48679,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
-    "faculty": "FASS",
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -51413,7 +51422,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -51472,7 +51481,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
-    "faculty": "FASS",
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -53406,7 +53415,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -55815,8 +55824,8 @@
         ]
       }
     ],
-    "ectsScience": null,
-    "ectsEngineering": null,
+    "ectsScience": 0,
+    "ectsEngineering": 0,
     "availability": [
       {
         "title": "Seats",
@@ -56109,7 +56118,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 7,
-    "faculty": "FASS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -56250,7 +56259,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 7,
-    "faculty": "FASS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Studio",
     "credits": 4,
@@ -57020,8 +57029,8 @@
         ]
       }
     ],
-    "ectsScience": null,
-    "ectsEngineering": null,
+    "ectsScience": 0,
+    "ectsEngineering": 0,
     "availability": [
       {
         "title": "Seats",
@@ -59605,7 +59614,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -59667,7 +59676,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -59729,7 +59738,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -59791,7 +59800,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -59853,7 +59862,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -59915,7 +59924,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -59977,7 +59986,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -60039,7 +60048,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -60101,7 +60110,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -60163,7 +60172,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -60225,7 +60234,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -60356,6 +60365,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -60424,7 +60434,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
-    "faculty": "FASS",
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -60496,7 +60506,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
-    "faculty": "FASS",
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -65157,8 +65167,8 @@
         ]
       }
     ],
-    "ectsScience": null,
-    "ectsEngineering": null,
+    "ectsScience": 0,
+    "ectsEngineering": 0,
     "availability": [
       {
         "title": "Seats",
@@ -65708,7 +65718,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "credits": 3,
@@ -65892,7 +65902,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "credits": 3,
@@ -67233,7 +67243,7 @@
           "to": "12:30 pm"
         },
         "days": "T",
-        "where": "FASS G048",
+        "where": "FASS 1080",
         "dateRange": {
           "from": "Feb 15, 2027",
           "to": "May 28, 2027"
@@ -67250,7 +67260,7 @@
           "to": "11:30 am"
         },
         "days": "W",
-        "where": "FMAN G056",
+        "where": "FASS 1096",
         "dateRange": {
           "from": "Feb 15, 2027",
           "to": "May 28, 2027"
@@ -67411,7 +67421,7 @@
           "to": "10:30 am"
         },
         "days": "W",
-        "where": "FMAN G056",
+        "where": "FASS 1096",
         "dateRange": {
           "from": "Feb 15, 2027",
           "to": "May 28, 2027"
@@ -67428,7 +67438,7 @@
           "to": "12:30 pm"
         },
         "days": "R",
-        "where": "FMAN G056",
+        "where": "FMAN G098",
         "dateRange": {
           "from": "Feb 15, 2027",
           "to": "May 28, 2027"
@@ -67517,7 +67527,7 @@
           "to": "12:30 pm"
         },
         "days": "W",
-        "where": "FMAN G062",
+        "where": "FASS 1096",
         "dateRange": {
           "from": "Feb 15, 2027",
           "to": "May 28, 2027"
@@ -68424,8 +68434,8 @@
         ]
       }
     ],
-    "ectsScience": null,
-    "ectsEngineering": null,
+    "ectsScience": 0,
+    "ectsEngineering": 0,
     "availability": [
       {
         "title": "Seats",
@@ -68972,7 +68982,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 7,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -69061,7 +69071,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 7,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -72695,7 +72705,16 @@
         "capacity": 0,
         "actual": 0,
         "remaining": 0
+      },
+      {
+        "title": "Cross List Seats",
+        "capacity": 9999,
+        "actual": 0,
+        "remaining": 9999
       }
+    ],
+    "prerequisites": [
+      "CS 435"
     ]
   },
   {
@@ -72831,8 +72850,8 @@
         ]
       }
     ],
-    "ectsScience": null,
-    "ectsEngineering": null,
+    "ectsScience": 0,
+    "ectsEngineering": 0,
     "availability": [
       {
         "title": "Seats",
@@ -73061,8 +73080,8 @@
         ]
       }
     ],
-    "ectsScience": null,
-    "ectsEngineering": null,
+    "ectsScience": 0,
+    "ectsEngineering": 0,
     "availability": [
       {
         "title": "Seats",
@@ -73127,8 +73146,8 @@
         ]
       }
     ],
-    "ectsScience": null,
-    "ectsEngineering": null,
+    "ectsScience": 0,
+    "ectsEngineering": 0,
     "availability": [
       {
         "title": "Seats",
@@ -73348,7 +73367,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -73410,7 +73429,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -73472,7 +73491,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -73534,7 +73553,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -73596,7 +73615,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -73658,7 +73677,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -73720,7 +73739,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -73782,7 +73801,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -73844,7 +73863,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -73906,7 +73925,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -73968,7 +73987,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -74030,7 +74049,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -74092,7 +74111,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -74154,7 +74173,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -74216,7 +74235,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -74278,7 +74297,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -74340,7 +74359,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -74402,7 +74421,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -74464,7 +74483,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Project",
     "credits": 3,
@@ -74526,7 +74545,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "credits": 3,
@@ -75018,7 +75037,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
-    "faculty": "FASS",
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -75081,7 +75100,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
-    "faculty": "FASS",
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -75150,7 +75169,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
-    "faculty": "FASS",
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -75219,7 +75238,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
-    "faculty": "FASS",
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -75288,7 +75307,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
-    "faculty": "FASS",
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -75351,7 +75370,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
-    "faculty": "FASS",
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -75423,7 +75442,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
-    "faculty": "FASS",
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -75495,7 +75514,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
-    "faculty": "FASS",
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -75567,7 +75586,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
-    "faculty": "FASS",
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -75639,7 +75658,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
-    "faculty": "FASS",
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -75711,7 +75730,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
-    "faculty": "FASS",
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -75783,7 +75802,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
-    "faculty": "FASS",
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -75855,7 +75874,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 3,
-    "faculty": "FASS",
+    "language": "Turkish",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -86145,6 +86164,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -86253,8 +86273,8 @@
         ]
       }
     ],
-    "ectsScience": null,
-    "ectsEngineering": null,
+    "ectsScience": 0,
+    "ectsEngineering": 0,
     "availability": [
       {
         "title": "Seats",
@@ -86580,8 +86600,8 @@
         ]
       }
     ],
-    "ectsScience": null,
-    "ectsEngineering": null,
+    "ectsScience": 0,
+    "ectsEngineering": 0,
     "availability": [
       {
         "title": "Seats",
@@ -86747,8 +86767,8 @@
         ]
       }
     ],
-    "ectsScience": null,
-    "ectsEngineering": null,
+    "ectsScience": 0,
+    "ectsEngineering": 0,
     "availability": [
       {
         "title": "Seats",
@@ -86896,8 +86916,8 @@
         ]
       }
     ],
-    "ectsScience": null,
-    "ectsEngineering": null,
+    "ectsScience": 0,
+    "ectsEngineering": 0,
     "availability": [
       {
         "title": "Seats",
@@ -86979,8 +86999,8 @@
         ]
       }
     ],
-    "ectsScience": null,
-    "ectsEngineering": null,
+    "ectsScience": 0,
+    "ectsEngineering": 0,
     "availability": [
       {
         "title": "Seats",
@@ -87108,8 +87128,8 @@
         ]
       }
     ],
-    "ectsScience": null,
-    "ectsEngineering": null,
+    "ectsScience": 0,
+    "ectsEngineering": 0,
     "availability": [
       {
         "title": "Seats",
@@ -88283,7 +88303,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 6,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -92162,7 +92182,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 7,
-    "faculty": "FENS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "credits": 4,
@@ -95040,8 +95060,8 @@
         ]
       }
     ],
-    "ectsScience": null,
-    "ectsEngineering": null,
+    "ectsScience": 0,
+    "ectsEngineering": 0,
     "availability": [
       {
         "title": "Seats",
@@ -100267,7 +100287,7 @@
       "Exchange - Erasmus Mundus UG"
     ],
     "ects": 5,
-    "faculty": "FASS",
+    "language": "English",
     "campus": "Sabancı University Campus",
     "scheduleType": "Lecture",
     "method": "TR",
@@ -100936,6 +100956,162 @@
     ],
     "prerequisites": [
       "ENS 203"
+    ]
+  },
+  {
+    "name": "Advanced Molecular Biology",
+    "crn": 24020,
+    "subject": "BIO",
+    "code": 501,
+    "type": null,
+    "section": "0",
+    "detailURL": "https://suis.sabanciuniv.edu/prod/bwckschd.p_disp_detail_sched?term_in=202602&crn_in=24020",
+    "term": "Spring 2026-2027",
+    "levels": [
+      "Doctorate",
+      "Undeclared",
+      "Scientific Preparatory",
+      "Undergraduate",
+      "Masters",
+      "Special Student",
+      "Exchange - Socrates Erasmus UG",
+      "Exchange - Socrates Erasmus MA",
+      "Exchange - Socrates Erasmus DR",
+      "Exchange - Erasmus Mundus MA",
+      "Exchange - Erasmus Mundus DR",
+      "Exchange - Erasmus Mundus UG"
+    ],
+    "ects": 10,
+    "language": "English",
+    "faculty": "FENS",
+    "campus": "Sabancı University Campus",
+    "scheduleType": "Lecture",
+    "credits": 3,
+    "catalogEntryURL": "https://suis.sabanciuniv.edu/prod/bwckctlg.p_display_courses?term_in=202602&one_subj=BIO&sel_crse_strt=501&sel_crse_end=501&sel_subj=&sel_levl=&sel_schd=&sel_coll=&sel_divs=&sel_dept=&sel_attr=",
+    "schedule": [
+      {
+        "type": "Class",
+        "time": {
+          "from": "3:40 pm",
+          "to": "4:30 pm"
+        },
+        "days": "M",
+        "where": "FENS G015",
+        "dateRange": {
+          "from": "Feb 15, 2027",
+          "to": "May 28, 2027"
+        },
+        "scheduleType": null,
+        "instructors": [
+          "Duygu Kuzuoğlu Öztürk"
+        ]
+      },
+      {
+        "type": "Class",
+        "time": {
+          "from": "10:40 am",
+          "to": "12:30 pm"
+        },
+        "days": "T",
+        "where": "FENS L035",
+        "dateRange": {
+          "from": "Feb 15, 2027",
+          "to": "May 28, 2027"
+        },
+        "scheduleType": null,
+        "instructors": [
+          "Duygu Kuzuoğlu Öztürk"
+        ]
+      }
+    ],
+    "ectsScience": null,
+    "ectsEngineering": null,
+    "availability": [
+      {
+        "title": "Seats",
+        "capacity": 20,
+        "actual": 0,
+        "remaining": 20
+      },
+      {
+        "title": "Waitlist Seats",
+        "capacity": 0,
+        "actual": 0,
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "name": "Quantum Programming II",
+    "crn": 24021,
+    "subject": "CS",
+    "code": 550,
+    "type": null,
+    "section": "0",
+    "detailURL": "https://suis.sabanciuniv.edu/prod/bwckschd.p_disp_detail_sched?term_in=202602&crn_in=24021",
+    "term": "Spring 2026-2027",
+    "levels": [
+      "Doctorate",
+      "Undeclared",
+      "Scientific Preparatory",
+      "Undergraduate",
+      "Masters",
+      "Special Student",
+      "Exchange - Socrates Erasmus UG",
+      "Exchange - Socrates Erasmus MA",
+      "Exchange - Socrates Erasmus DR",
+      "Exchange - Erasmus Mundus MA",
+      "Exchange - Erasmus Mundus DR",
+      "Exchange - Erasmus Mundus UG"
+    ],
+    "ects": 10,
+    "language": "English",
+    "faculty": "FENS",
+    "campus": "Sabancı University Campus",
+    "scheduleType": "Lecture",
+    "method": "TR",
+    "credits": 3,
+    "catalogEntryURL": "https://suis.sabanciuniv.edu/prod/bwckctlg.p_display_courses?term_in=202602&one_subj=CS&sel_crse_strt=550&sel_crse_end=550&sel_subj=&sel_levl=&sel_schd=&sel_coll=&sel_divs=&sel_dept=&sel_attr=",
+    "schedule": [
+      {
+        "type": "Class",
+        "time": {
+          "from": "9:40 am",
+          "to": "12:30 pm"
+        },
+        "days": "F",
+        "where": "FASS G022",
+        "dateRange": {
+          "from": "Feb 15, 2027",
+          "to": "May 28, 2027"
+        },
+        "scheduleType": null,
+        "instructors": [
+          "Özlem Salehi Köken"
+        ]
+      }
+    ],
+    "ectsScience": null,
+    "ectsEngineering": null,
+    "availability": [
+      {
+        "title": "Seats",
+        "capacity": 10,
+        "actual": 0,
+        "remaining": 10
+      },
+      {
+        "title": "Waitlist Seats",
+        "capacity": 0,
+        "actual": 0,
+        "remaining": 0
+      },
+      {
+        "title": "Cross List Seats",
+        "capacity": 9999,
+        "actual": 0,
+        "remaining": 9999
+      }
     ]
   }
 ]
